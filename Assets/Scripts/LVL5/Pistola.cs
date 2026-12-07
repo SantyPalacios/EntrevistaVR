@@ -48,7 +48,6 @@ public class Pistola : MonoBehaviour
     private Quaternion rotacionOrigen;
     private bool agarrada = false;
     private Coroutine rutinaVuelta;
-    private bool gatilloAntes = false;
     private Dictionary<Material, Color> coloresOriginalesPistola;
 
     private void Start()
@@ -105,6 +104,7 @@ public class Pistola : MonoBehaviour
         {
             grab.selectEntered.AddListener(OnAgarrada);
             grab.selectExited.AddListener(OnSoltada);
+            grab.activated.AddListener(OnActivada);
         }
 
         if (lineaLaser != null)
@@ -121,30 +121,13 @@ public class Pistola : MonoBehaviour
         if (agarrada && lineaLaser != null)
             ActualizarLaser();
 
-        // Detectar el gatillo (trigger) directamente del dispositivo XR.
-        bool gatillo = LeerGatillo();
-        if (agarrada && gatillo && !gatilloAntes)
-        {
-            Disparar();
-        }
-        gatilloAntes = gatillo;
-
         ActualizarApariencia();
     }
 
-    /// <summary>
-    /// Lee el botón de gatillo (trigger) de cualquiera de las dos manos.
-    /// </summary>
-    private bool LeerGatillo()
+    private void OnActivada(ActivateEventArgs args)
     {
-        var right = InputDevices.GetDeviceAtXRNode(XRNode.RightHand);
-        var left = InputDevices.GetDeviceAtXRNode(XRNode.LeftHand);
-
-        bool r = false, l = false;
-        if (right.isValid) right.TryGetFeatureValue(CommonUsages.triggerButton, out r);
-        if (left.isValid) left.TryGetFeatureValue(CommonUsages.triggerButton, out l);
-
-        return r || l;
+        if (agarrada)
+            Disparar();
     }
 
     private void OnAgarrada(SelectEnterEventArgs args)
@@ -263,9 +246,12 @@ public class Pistola : MonoBehaviour
         // Congelamos la física para que no se caiga/arroje mientras vuelve.
         if (rb != null)
         {
+            if (!rb.isKinematic)
+            {
+                rb.velocity = Vector3.zero;
+                rb.angularVelocity = Vector3.zero;
+            }
             rb.isKinematic = true;
-            rb.velocity = Vector3.zero;
-            rb.angularVelocity = Vector3.zero;
         }
 
         float duracion = 0.5f;

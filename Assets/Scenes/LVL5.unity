@@ -1131,7 +1131,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &227278639
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5593,78 +5593,78 @@ MonoBehaviour:
   - nombre: Crear fondo
     rol: 1
     nombreArchivo: D_Mejorar interfaz
-  - nombre: Hacer factura
+  - nombre: Calcular costos
     rol: 2
-    nombreArchivo: M_Afinar voces
-  - nombre: Revisar gastos
-    rol: 2
-    nombreArchivo: M_Ajustar volumen
-  - nombre: Preparar presupuesto
-    rol: 2
-    nombreArchivo: M_Componer musica
-  - nombre: Registrar pago
-    rol: 2
-    nombreArchivo: M_Crear efectos de sonido
-  - nombre: Revisar cuentas
-    rol: 2
-    nombreArchivo: M_Crear melodias
+    nombreArchivo: C_Calcular costos
   - nombre: Calcular impuestos
     rol: 2
-    nombreArchivo: M_Crear pistas
+    nombreArchivo: C_Calcular impuestos
+  - nombre: Hacer una factura
+    rol: 2
+    nombreArchivo: C_Hacer una factura
   - nombre: Organizar facturas
     rol: 2
-    nombreArchivo: M_Editar audio
-  - nombre: Preparar informe financiero
+    nombreArchivo: C_Organizar facturas
+  - nombre: Preparar informes
     rol: 2
-    nombreArchivo: M_Grabar sonido
+    nombreArchivo: C_Preparar informes
+  - nombre: Registrar pagos
+    rol: 2
+    nombreArchivo: C_Registrar pagos
+  - nombre: Revisar cuentas
+    rol: 2
+    nombreArchivo: C_Revisar cuentas
+  - nombre: Revisar gastos
+    rol: 2
+    nombreArchivo: C_Revisar gastos
+  - nombre: Afinar voces
+    rol: 3
+    nombreArchivo: M_Afinar voces
+  - nombre: Ajustar volumen
+    rol: 3
+    nombreArchivo: M_Ajustar volumen
   - nombre: "Componer m\xFAsica"
     rol: 3
-    nombreArchivo: MK_Analizar metricas
-  - nombre: "Crear melod\xEDa"
-    rol: 3
-    nombreArchivo: MK_Analizar redes
-  - nombre: Grabar sonido
-    rol: 3
-    nombreArchivo: MK_Crear campana
-  - nombre: Editar audio
-    rol: 3
-    nombreArchivo: MK_Crear contenido
+    nombreArchivo: M_Componer musica
   - nombre: Crear efectos de sonido
     rol: 3
-    nombreArchivo: MK_Disenar anuncio
-  - nombre: Mezclar pistas
+    nombreArchivo: M_Crear efectos de sonido
+  - nombre: "Crear melod\xEDas"
     rol: 3
-    nombreArchivo: MK_Estudiar marcas
-  - nombre: "Crear m\xFAsica de combate"
+    nombreArchivo: M_Crear melodias
+  - nombre: Crear pistas
     rol: 3
-    nombreArchivo: MK_Planear evento
-  - nombre: "Crear m\xFAsica de men\xFA"
+    nombreArchivo: M_Crear pistas
+  - nombre: Editar audio
     rol: 3
-    nombreArchivo: MK_Publicar post
-  - nombre: Publicar post
+    nombreArchivo: M_Editar audio
+  - nombre: Grabar sonido
+    rol: 3
+    nombreArchivo: M_Grabar sonido
+  - nombre: "Analizar m\xE9tricas"
     rol: 4
-    nombreArchivo: C_Calcular costos
+    nombreArchivo: MK_Analizar metricas
+  - nombre: Analizar redes
+    rol: 4
+    nombreArchivo: MK_Analizar redes
   - nombre: "Crear campa\xF1a"
     rol: 4
-    nombreArchivo: C_Calcular impuestos
-  - nombre: "Dise\xF1ar anuncio"
-    rol: 4
-    nombreArchivo: C_Hacer una factura
-  - nombre: Analizar redes sociales
-    rol: 4
-    nombreArchivo: C_Organizar facturas
-  - nombre: "Preparar promoci\xF3n"
-    rol: 4
-    nombreArchivo: C_Preparar informes
+    nombreArchivo: MK_Crear campana
   - nombre: Crear contenido
     rol: 4
-    nombreArchivo: C_Registrar pagos
-  - nombre: "Revisar estad\xEDsticas"
+    nombreArchivo: MK_Crear contenido
+  - nombre: "Dise\xF1ar anuncio"
     rol: 4
-    nombreArchivo: C_Revisar cuentas
-  - nombre: "Planificar campa\xF1a"
+    nombreArchivo: MK_Disenar anuncio
+  - nombre: Estudiar marcas
     rol: 4
-    nombreArchivo: C_Revisar gastos
+    nombreArchivo: MK_Estudiar marcas
+  - nombre: Planear evento
+    rol: 4
+    nombreArchivo: MK_Planear evento
+  - nombre: Publicar post
+    rol: 4
+    nombreArchivo: MK_Publicar post
   duracionMin: 1
   duracionMax: 10
 --- !u!1 &1021864341
@@ -6096,7 +6096,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1036782492
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6831,8 +6831,9 @@ MonoBehaviour:
       m_Calls: []
   m_text: Tareas restantes
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a578d3cb4fbad4346b0de74854077132, type: 2}
+  m_sharedMaterial: {fileID: -8327193920124389253, guid: a578d3cb4fbad4346b0de74854077132,
+    type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -6856,8 +6857,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 60
-  m_fontSizeBase: 60
+  m_fontSize: 55
+  m_fontSizeBase: 55
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -6921,7 +6922,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: -8327193920124389253, guid: a578d3cb4fbad4346b0de74854077132, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6960,7 +6961,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1254852478
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7052,7 +7053,7 @@ RectTransform:
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 2120318175}
-  - {fileID: 1443508477}
+  - {fileID: 1884034998}
   - {fileID: 1871670055}
   - {fileID: 793382645}
   m_Father: {fileID: 1376874469}
@@ -8705,16 +8706,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1443508476}
-  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: -0}
-  m_LocalScale: {x: 4.06, y: 4.06, z: 4.06}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -0.000068136345}
+  m_LocalScale: {x: 0.63736254, y: 0.82877463, z: 0.828775}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 1264866825}
+  m_Father: {fileID: 1884034998}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 106}
+  m_AnchoredPosition: {x: 30.61229, y: 2.857872}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1443508478
@@ -8739,8 +8740,9 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a578d3cb4fbad4346b0de74854077132, type: 2}
+  m_sharedMaterial: {fileID: -8327193920124389253, guid: a578d3cb4fbad4346b0de74854077132,
+    type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -8800,7 +8802,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -110.765335, y: 0, z: -108.96326, w: 0}
+  m_margin: {x: -110.765335, y: 0, z: -10.727425, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -10494,7 +10496,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1616373901
 RectTransform:
   m_ObjectHideFlags: 0
@@ -12154,7 +12156,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1871670055
 RectTransform:
   m_ObjectHideFlags: 0
@@ -12211,6 +12213,82 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1871670054}
+  m_CullTransparentMesh: 1
+--- !u!1 &1884034997
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1884034998}
+  - component: {fileID: 1884035000}
+  - component: {fileID: 1884034999}
+  m_Layer: 0
+  m_Name: FondoEstado
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1884034998
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884034997}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 6.37, y: 4.8987956, z: 4.8987956}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1443508477}
+  m_Father: {fileID: 1264866825}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -10, y: 92}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1884034999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884034997}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: e8f672b80dad67b48a2ba23a2b0e0d53, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1884035000
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884034997}
   m_CullTransparentMesh: 1
 --- !u!1001 &1888792112
 PrefabInstance:
